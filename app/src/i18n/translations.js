@@ -28,6 +28,15 @@ export const UI_TEXT = {
 
   selectLanguage: { en: 'Select Language', hi: 'भाषा चुनें', ur: 'زبان منتخب کریں' },
 
+  // Row labels in Career & Education
+  career: {
+    profession: { en: 'Profession', hi: 'पेशा', ur: 'پیشہ' },
+    company: { en: 'Company', hi: 'कंपनी', ur: 'کمپنی' },
+    workingSince: { en: 'Working since', hi: 'कार्यरत', ur: 'ملازمت از' },
+    location: { en: 'Work location', hi: 'कार्यस्थल', ur: 'جائے ملازمت' },
+  },
+  viewProfile: { en: 'View profile', hi: 'प्रोफ़ाइल देखें', ur: 'پروفائل دیکھیں' },
+
   photographs: { en: 'Photographs', hi: 'तस्वीरें', ur: 'تصاویر' },
   openPhoto: { en: 'Open photo', hi: 'फोटो खोलें', ur: 'تصویر کھولیں' },
   // {current} and {total} are replaced at runtime

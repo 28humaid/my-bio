@@ -49,6 +49,7 @@ export const sections = [
     education: [
       {
         id: 'mtech',
+        label: { en: 'Post-graduation', hi: 'स्नातकोत्तर', ur: 'پوسٹ گریجویشن' },
         degree: {
           en: 'M.Tech (Computer Engineering)',
           hi: 'एम.टेक (कंप्यूटर इंजीनियरिंग)',
@@ -59,6 +60,7 @@ export const sections = [
       },
       {
         id: 'mca',
+        label: { en: 'Previous degree', hi: 'पिछली डिग्री', ur: 'سابقہ ڈگری' },
         degree: { en: 'MCA', hi: 'एमसीए', ur: 'ایم سی اے' },
         institution: { en: 'Jamia Millia Islamia', hi: 'जामिया मिल्लिया इस्लामिया', ur: 'جامعہ ملیہ اسلامیہ' },
         year: 2022,
@@ -235,6 +237,7 @@ export const sections = [
     points: [
       {
         id: 'home',
+        label: { en: 'Age & home', hi: 'उम्र एवं घर', ur: 'عمر اور گھر' },
         icon: 'home',
         text: {
           en: 'Preferably a few years younger, and someone who would like to focus on home and family; her needs and well-being will be taken care of.',
@@ -244,6 +247,7 @@ export const sections = [
       },
       {
         id: 'caste',
+        label: { en: 'Caste', hi: 'जाति', ur: 'ذات' },
         icon: 'families',
         text: {
           en: 'There is no preference for any particular caste or biradari; what matters is compatibility and mutual respect between the two families.',
@@ -253,6 +257,7 @@ export const sections = [
       },
       {
         id: 'maslak',
+        label: { en: 'Maslak', hi: 'मसलक', ur: 'مسلک' },
         icon: 'respect',
         text: {
           en: 'Maslak is not a concern. Whether Barelvi, Deobandi, Ahl-e-Hadith, etc., her beliefs and practices will be fully respected and accommodated.',
@@ -262,6 +267,7 @@ export const sections = [
       },
       // {
       //   id: 'dowry',
+      //   label: { en: 'Dowry', hi: 'दहेज', ur: 'جہیز' },
       //   icon: 'dowry',
       //   text: {
       //     en: 'No dowry (jahez) will be asked for or accepted, in any form.',

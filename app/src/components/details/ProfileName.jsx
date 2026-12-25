@@ -14,7 +14,7 @@ export default function ProfileName() {
       <SectionHeading>
         <span id={HEADING_ID}>{t(UI_TEXT.nameSection)}</span>
       </SectionHeading>
-      <p className="heading text-3xl leading-tight text-forest">{t(profile.name)}</p>
+      <p className="heading text-[34px] leading-tight sm:text-4xl text-forest">{t(profile.name)}</p>
     </section>
   )
 }
