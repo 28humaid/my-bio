@@ -4,7 +4,7 @@ import { TAB } from './constants/tabs.js'
 import useHashTab from './hooks/useHashTab.js'
 import DetailsPage from './pages/DetailsPage.jsx'
 import ImagesPage from './pages/ImagesPage.jsx'
-import LanguagePage from './pages/LanguagePage.jsx'
+// import LanguagePage from './pages/LanguagePage.jsx'
 
 export default function App() {
   const [activeTab, setActiveTab] = useHashTab()
