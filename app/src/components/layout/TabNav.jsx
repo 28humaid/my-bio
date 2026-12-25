@@ -14,7 +14,7 @@ export default function TabNav({ activeTab, onTabChange }) {
 
   return (
     <nav aria-label={t(UI_TEXT.navLabel)} className="w-full sm:w-auto">
-      <ul className="grid grid-cols-3 gap-1.5 sm:flex">
+      <ul className="grid grid-cols-2 gap-1 sm:flex">
         {TAB_ORDER.map((tab) => {
           const isActive = tab === activeTab
           return (

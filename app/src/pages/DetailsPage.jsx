@@ -7,6 +7,7 @@ import FamilyTimeline from '../components/family/FamilyTimeline.jsx'
 import { SECTION_TYPE } from '../constants/sections.js'
 import { sections } from '../data/biodata.js'
 import useLanguage from '../i18n/useLanguage.js'
+import ImagesPage from './ImagesPage.jsx'
 
 /** The content under a section heading, chosen by the section's type */
 function SectionContent({ section }) {
@@ -41,6 +42,9 @@ export default function DetailsPage() {
           </section>
         )
       })}
+
+      {/* Photos follow the last section (Contact) */}
+      <ImagesPage />
     </div>
   )
 }
