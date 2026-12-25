@@ -4,7 +4,7 @@
  */
 export const UI_TEXT = {
   tabs: {
-    language: { en: 'Language', hi: 'भाषा', ur: 'زبان' },
+    // language: { en: 'Language', hi: 'भाषा', ur: 'زبان' },
     details: { en: 'Details', hi: 'विवरण', ur: 'تفصیلات' },
     images: { en: 'Images', hi: 'तस्वीरें', ur: 'تصاویر' },
   },

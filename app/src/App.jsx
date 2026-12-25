@@ -15,9 +15,9 @@ export default function App() {
       <Header activeTab={activeTab} onTabChange={setActiveTab} />
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-6 sm:px-8 sm:py-12">
-        {activeTab === TAB.LANGUAGE && (
+        {/* {activeTab === TAB.LANGUAGE && (
           <LanguagePage onLanguageSelected={() => setActiveTab(TAB.DETAILS)} />
-        )}
+        )} */}
         {activeTab === TAB.DETAILS && <DetailsPage />}
         {activeTab === TAB.IMAGES && <ImagesPage />}
       </main>

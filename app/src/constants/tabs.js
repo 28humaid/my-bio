@@ -1,5 +1,5 @@
 export const TAB = Object.freeze({
-  LANGUAGE: 'language',
+  // LANGUAGE: 'language',
   DETAILS: 'details',
   IMAGES: 'images',
 })
@@ -8,4 +8,4 @@ export const TAB = Object.freeze({
 export const TAB_ORDER = [TAB.LANGUAGE, TAB.DETAILS, TAB.IMAGES]
 
 /** Every visit starts here, whatever hash the link carries */
-export const DEFAULT_TAB = TAB.LANGUAGE
+export const DEFAULT_TAB = TAB.DETAILS
